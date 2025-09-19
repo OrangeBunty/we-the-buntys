@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bunty's Only</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    width: 100%;
+    overflow: hidden;
+    background-image: url('https://www.motortrend.com/files/68c9bea8becea400028501d4/001-2025-ford-mustang-gtd-lead.jpg?w=768&width=768&q=75&format=webp'); /* Replace with your car image URL */
+    background-size: cover;
+    background-position: center;
+    cursor: pointer;
+  }
+</style>
+</head>
+<body>
+
+<script>
+let clickCount = 0;
+let timer;
+
+document.body.addEventListener('click', () => {
+    clickCount++;
+
+    if (clickCount === 3) {
+        window.open('https://sites.google.com/view/bunty-classroom/home', '_blank'); // Replace with your website link
+        clickCount = 0;
+        clearTimeout(timer);
+    } else {
+        clearTimeout(timer);
+        timer = setTimeout(() => clickCount = 0, 500); // reset after 0.5s
+    }
+});
+</script>
+
+</body>
+</html>
